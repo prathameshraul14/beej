@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  --background: #FBF9F4;
+  --foreground: #1B1C19;
+  --card-bg: #FFFFFF;
+  --primary-forest: #01261F;
+  --primary-container: #1A3C34;
+  --vibrant-lime: #C1FF72;
+  --lime-glow: #B7F569;
+  --accent-green: #2E7D32;
+  --earth-brown: #795548;
+  --sky-blue: #B3E5FC;
+  --soft-gold: #FFD54F;
+  --danger-red: #BA1A1A;
+}
+
+@layer base {
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+}
+
+/* Editorial Typography */
+.font-editorial {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* Stitch Lumina Eco-Editorial Glassmorphism */
+.stitch-glass {
+  background: rgba(251, 249, 244, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(1, 38, 31, 0.08);
+}
+
+.stitch-glass-dark {
+  background: rgba(1, 38, 31, 0.88);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(193, 255, 114, 0.25);
+  box-shadow: 0 16px 40px -8px rgba(1, 38, 31, 0.5);
+}
+
+.stitch-card {
+  background: #FFFFFF;
+  border-radius: 28px;
+  border: 1px solid rgba(1, 38, 31, 0.06);
+  box-shadow: 0 8px 32px -4px rgba(1, 38, 31, 0.04), 0 2px 8px -1px rgba(1, 38, 31, 0.02);
+  transition: all 0.35 cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.stitch-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 40px -6px rgba(1, 38, 31, 0.08), 0 0 30px rgba(193, 255, 114, 0.25);
+}
+
+/* Lime Glow Backlight */
+.stitch-lime-glow {
+  box-shadow: 0 0 35px 5px rgba(193, 255, 114, 0.45);
+}
+
+/* High-Impact Editorial Button */
+.stitch-btn-primary {
+  background: #01261F;
+  color: #FBF9F4;
+  border-radius: 9999px;
+  font-weight: 800;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.stitch-btn-primary:hover {
+  background: #1A3C34;
+  box-shadow: 0 0 25px rgba(193, 255, 114, 0.4);
+  transform: scale(1.02);
+}
+
+.stitch-btn-lime {
+  background: #C1FF72;
+  color: #01261F;
+  border-radius: 9999px;
+  font-weight: 800;
+  box-shadow: 0 4px 20px rgba(193, 255, 114, 0.45);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.stitch-btn-lime:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 28px rgba(193, 255, 114, 0.65);
+}
+
+/* Legacy Apple glass alias for seamless compatibility */
+.apple-glass {
+  background: rgba(251, 249, 244, 0.78);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(1, 38, 31, 0.08);
+}
+
+.apple-glass-dark {
+  background: rgba(1, 38, 31, 0.88);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(193, 255, 114, 0.25);
+}
+
+.apple-card {
+  background: #FFFFFF;
+  border-radius: 28px;
+  border: 1px solid rgba(1, 38, 31, 0.06);
+  box-shadow: 0 8px 32px -4px rgba(1, 38, 31, 0.04);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.apple-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 40px -6px rgba(1, 38, 31, 0.08);
+}
+
+/* Tabular Numbers */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(1, 38, 31, 0.15);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(1, 38, 31, 0.3);
+}
+
+/* Floating Animation */
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(2deg); }
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+/* Leaf Pulse Effect */
+@keyframes leafGlow {
+  0%, 100% { filter: drop-shadow(0 0 4px rgba(193, 255, 114, 0.5)); }
+  50% { filter: drop-shadow(0 0 16px rgba(193, 255, 114, 0.9)); }
+}
+
+.animate-leaf-glow {
+  animation: leafGlow 3s ease-in-out infinite;
+}
